@@ -1,6 +1,6 @@
 
-export TALOSCONFIG=/home/nasadmin/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.34.6 --dry-run
-export TALOSCONFIG=/home/nasadmin/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.35.0 --dry-run
+export TALOSCONFIG=$HOME/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.34.6 --dry-run
+export TALOSCONFIG=$HOME/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.35.0 --dry-run
 
 seems like this worked
 
@@ -54,8 +54,8 @@ einfach warten! Das kommt dann schon.
 
 # k8s upgrades
 
-export TALOSCONFIG=/home/nasadmin/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.34.6 --dry-run
-export TALOSCONFIG=/home/nasadmin/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.35.0 --dry-run
+export TALOSCONFIG=$HOME/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.34.6 --dry-run
+export TALOSCONFIG=$HOME/k8s-cluster-talos/cluster/talosconfig; talosctl upgrade-k8s -n control-node-1 --to 1.35.0 --dry-run
 
 # nachstes mal backup der vms machen
 
